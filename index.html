@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Майстер на всі Руки | СТО</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lato-font@3.0.0/css/lato-font.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">Майстер на всі Руки</a>
+    <nav><a href="#services">Послуги</a><a href="#contacts">Контакти</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Ваше авто в надійних руках</h1>
+        <p>Оберіть послугу, день і час. Ми зателефонуємо та підтвердимо запис.</p>
+        <a class="btn" href="#book">Записатись</a>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <div class="wheel" data-tilt><div class="face"><div class="rim"></div></div></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Послуги та орієнтовні ціни</h2>
+      <div class="grid">
+        <button class="card" type="button" data-tilt data-service="Заміна оливи"><b>Заміна оливи</b><span>Олива та фільтр двигуна</span><strong>від 5008 грн</strong></button>
+        <button class="card" type="button" data-tilt data-service="Діагностика ходової"><b>Діагностика ходової</b><span>Підвіска та кермо</span><strong>від 4021 грн</strong></button>
+        <button class="card" type="button" data-tilt data-service="Комп’ютерна діагностика"><b>Комп’ютерна діагностика</b><span>Зчитування помилок</span><strong>від 6003 грн</strong></button>
+        <button class="card" type="button" data-tilt data-service="Розвал-сходження 3D"><b>Розвал-сходження 3D</b><span>Регулювання кутів коліс</span><strong>від 7030 грн</strong></button>
+        <button class="card" type="button" data-tilt data-service="Заміна гальмівних колодок"><b>Заміна гальмівних колодок</b><span>Одна вісь</span><strong>від 5100 грн</strong></button>
+        <button class="card" type="button" data-tilt data-service="Шиномонтаж"><b>Шиномонтаж</b><span>Комплект із 4 коліс</span><strong>від 700 грн</strong></button>
+      </div>
+      <p class="note">Ціни за роботу без запчастин і матеріалів. Точну вартість назве майстер після огляду.</p>
+    </section>
+
+    <section id="book">
+      <h2>Записатись</h2>
+      <form id="booking">
+        <label class="wide">Послуга
+          <select name="service" required>
+            <option value="">Оберіть послугу</option>
+            <option>Заміна оливи</option>
+            <option>Діагностика ходової</option>
+            <option>Комп’ютерна діагностика</option>
+            <option>Розвал-сходження 3D</option>
+            <option>Заміна гальмівних колодок</option>
+            <option>Шиномонтаж</option>
+          </select>
+        </label>
+        <label>Бажана дата <input type="date" name="date" required></label>
+        <label>Бажаний час <select name="time" required></select></label>
+        <p class="wide hint" id="dateHint" role="status"></p>
+        <label>Ім’я <input name="name" autocomplete="name" minlength="2" maxlength="50" required></label>
+        <label>Телефон <input type="tel" name="phone" autocomplete="tel" placeholder="+380671234567" required></label>
+        <label class="wide">Марка та модель авто <input name="car" maxlength="60"></label>
+        <label class="wide">Коментар <textarea name="comment" rows="3" maxlength="300"></textarea></label>
+        <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="wide check"><input type="checkbox" name="consent" required> Погоджуюсь на обробку моїх даних для запису</label>
+        <button class="btn wide" type="submit">Записатись</button>
+        <p class="wide" id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <b>Майстер на всі Руки</b>
+    <a href="tel:+380634130200">+380 63 413 02 00</a>
+    <span>Пн–Сб: 09:00–18:00, неділя вихідний</span>
+    <span>Адреса: Львів</span>
+  </footer>
+</body>
+</html>
